@@ -50,7 +50,7 @@ Ces données serviront à mesurer :
 
 ---
 
-## 🧪 Utilisation dans le projet
+## Utilisation dans le projet
 
 Ces fichiers serviront à :  
 1. **Valider la précision** de la détection de fréquence fondamentale sur chaque corde.  
