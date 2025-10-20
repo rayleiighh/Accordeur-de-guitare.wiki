@@ -1,5 +1,5 @@
 
-# Accordeur de guitare numérique 🎶
+# Accordeur de guitare numérique 
 
 ## Présentation  
 Ce projet vise à développer un **accordeur de guitare numérique** capable de détecter en temps réel la fréquence fondamentale (f₀) d’une corde jouée et de l’associer à la note la plus proche selon le diapason standard (A4 = 440 Hz).  
