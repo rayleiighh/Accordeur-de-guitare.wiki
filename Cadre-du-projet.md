@@ -24,7 +24,7 @@ Enfin, une phase d’évaluation permettra de mesurer la précision moyenne du s
 
 ## 4. Limites du projet (MVP)
 Afin d’assurer la faisabilité du projet dans le temps imparti, certaines limites ont été volontairement fixées :  
-- **Instrument unique :** le système sera conçu pour une guitare standard à six cordes, ce qui restreint la plage fréquentielle (≈ 70–1200 Hz) et simplifie la détection.  
+- **Instrument unique :** le système sera conçu pour une guitare acoustique standard à six cordes, ce qui restreint la plage fréquentielle (≈ 70–1200 Hz) et simplifie la détection.  
 - **Mono :** un seul microphone sera utilisé, ce qui exclut la détection polyphonique ou la séparation de sources.  
 - **Temps réel basique :** le traitement s’effectuera par trames successives sans parallélisation.  
 - **Interface minimale :** le retour utilisateur sera limité à un affichage texte ou une simple jauge indicative.  
